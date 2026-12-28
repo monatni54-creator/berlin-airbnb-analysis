@@ -40,7 +40,7 @@ python -m streamlit run app.py
 `clean_data.py` -> `create_database.py` -> `run_queries.py` -> `analysis.py` -> `plots.py`
 (for example `python scripts/clean_data.py`).
 
-**Public app:** (link will be added after deployment)
+**Public app:** https://berlin-airbnb-analysis.streamlit.app
 
 ## 5. Files
 
