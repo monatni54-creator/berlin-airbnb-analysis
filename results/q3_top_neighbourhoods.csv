@@ -1,0 +1,11 @@
+district,neighbourhood,n_listings,avg_revenue,superhost_percent
+Charlottenburg-Wilmersdorf,Schloß Charlottenburg,34,48537.0,64.7
+Mitte,Alexanderplatz,337,44202.0,62.3
+Mitte,Moabit Ost,76,43980.0,52.6
+Pankow,Prenzlauer Berg Südwest,167,43042.0,46.7
+Mitte,Regierungsviertel,53,43036.0,47.2
+Pankow,Helmholtzplatz,93,42903.0,50.5
+Pankow,Prenzlauer Berg Nord,64,40176.0,70.3
+Mitte,Moabit West,72,40059.0,45.8
+Mitte,Wedding Zentrum,57,40025.0,45.6
+Friedrichshain-Kreuzberg,südliche Luisenstadt,89,39289.0,34.8

@@ -1,0 +1,7 @@
+host_type,host_status,n_listings,avg_price,avg_nights_booked,avg_revenue
+Professional (6+),Superhost,626,236.0,177.6,40850.0
+Small (2-5),Superhost,846,182.9,195.6,35416.0
+Single (1),Superhost,1110,158.1,204.8,31475.0
+Professional (6+),Other host,1199,174.0,161.2,28557.0
+Small (2-5),Other host,859,159.1,162.2,23979.0
+Single (1),Other host,1179,174.1,108.6,17354.0
