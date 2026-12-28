@@ -1,0 +1,7 @@
+# Raw and clean data are not uploaded (see README for the download links).
+# The small database is uploaded, because the public app needs it.
+data/raw/
+data/clean/
+__pycache__/
+.venv/
+.DS_Store
